@@ -1,0 +1,10 @@
+name=ESP32 CC1101 RF Tool
+version=1.1.0
+author=Kilo AI
+maintainer=Kilo AI <kilo@example.com>
+sentence=Standalone ESP32 CC1101 sub-GHz RF hacking tool with on-board OLED and button gestures
+paragraph=A portable RF analysis tool for the IdeaSpark ESP32 OLED board (ESP32-WROOM-32D + integrated SSD1306) with a CC1101 transceiver on SPI. Supports 300-928 MHz, multiple modulations, packet RX/TX, frequency scanning, jamming, brute force, record/replay, and NVS profile storage. Navigation uses the on-board BOOT button with tap, double-tap, triple-tap and hold gestures; RST keeps its hardware reset function.
+category=Communication
+url=https://github.com/kilo-org/esp32-cc1101-rf-tool
+architectures=esp32
+depends=Adafruit SSD1306, Adafruit GFX Library, SmartRC-CC1101-Driver-Lib
